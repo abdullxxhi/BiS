@@ -1,0 +1,6 @@
+{
+  "name": "Bi-Idhnillah Stores",
+  "description": "Family-owned variety store providing quality everyday essentials including socks, underwear, pants, and stationery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
